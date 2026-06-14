@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Medi-Agent"
+version = "0.1.0"
+description = "Agentic system capable of ingesting, understanding, and reasoning over raw pharmaceutical data from DailyMed"
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "langchain",
+    "langchain_ollama",
+    "pandas",
+    "scikit-learn",
+    "sentence-transformers",
+    "numpy",
+    "gradio",
+    "beautifulsoup4",
+    "langchain_text_splitters",
+    "lxml"
+]
+
+[project.scripts]
+medagent = "medagent.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

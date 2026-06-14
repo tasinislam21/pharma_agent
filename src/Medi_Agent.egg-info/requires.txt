@@ -1,0 +1,10 @@
+langchain
+langchain_ollama
+pandas
+scikit-learn
+sentence-transformers
+numpy
+gradio
+beautifulsoup4
+langchain_text_splitters
+lxml
